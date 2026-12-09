@@ -80,10 +80,6 @@
     {
       "id": "asset-integrity",
       "enabled": false
-    },
-    {
-      "id": "export-validator",
-      "enabled": false
     }
   ]
 }

@@ -1,1 +1,0 @@
-"use strict";const checks=["video stream","required audio","duration","dimensions/FPS","decode","complete ending","output not source"];module.exports={run(input={}){return{plugin:"Export Validator",topic:input.topic||null,checks,requestedFps:input.fps||undefined};}};

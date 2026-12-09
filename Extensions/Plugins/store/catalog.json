@@ -101,11 +101,6 @@
       "id": "asset-integrity",
       "name": "Asset Integrity",
       "description": "Missing, corrupt, empty and unlinked asset checks."
-    },
-    {
-      "id": "export-validator",
-      "name": "Export Validator",
-      "description": "Final stream, duration, FPS and decode checks."
     }
   ]
 }

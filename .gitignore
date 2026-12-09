@@ -1,0 +1,10 @@
+node_modules/
+.env
+.DS_Store
+Output/Videos/*
+!Output/Videos/.gitkeep
+Output/Reports/*
+!Output/Reports/.gitkeep
+Output/Prompts/*
+!Output/Prompts/.gitkeep
+*.log

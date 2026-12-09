@@ -1,0 +1,1 @@
+{"id":"revisio-fix","name":"Revisio_Fix","version":"1.0.0","type":"official-core","main":"index.js","enabledByDefault":true,"requires":["ffmpeg","ffprobe"]}

@@ -1,0 +1,1 @@
+{"schemaVersion":1,"plugins":[{"id":"revisio-fix","enabled":true},{"id":"prompt-optimizer","enabled":false},{"id":"theme-analyzer","enabled":false},{"id":"video-engine","enabled":false},{"id":"image-engine","enabled":false},{"id":"animation-engine","enabled":false},{"id":"audio-engine","enabled":false},{"id":"quality-control","enabled":false}]}

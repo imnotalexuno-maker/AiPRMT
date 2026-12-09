@@ -14,3 +14,14 @@ jobs:
           node-version: 20
       - run: npm test
       - run: npm start -- help
+      - name: Build source ZIP
+        if: github.ref == 'refs/heads/v2.0.0'
+        run: git archive --format=zip --prefix=AiPRMT-v2.0.0/ HEAD -o AiPRMT-v2.0.0.zip
+      - name: Upload source ZIP
+        if: github.ref == 'refs/heads/v2.0.0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: AiPRMT-v2.0.0-source
+          path: AiPRMT-v2.0.0.zip
+          if-no-files-found: error
+          retention-days: 30

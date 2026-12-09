@@ -1,10 +1,2 @@
-# Architecture
-
-AiPRMT separates prompt authoring from post-production.
-- `src/prompt-engine.js`: template-driven prompt generation.
-- `src/plugin-manager.js`: official plugin catalog and state.
-- `Extensions/Plugins/Core`: bundled core plugins.
-- `Prompts`: reusable prompt templates and thematic frameworks.
-- `Output`: local generated prompts, videos, and reports.
-
-Plugin state is stored in `Extensions/Plugins/registry.json`. The plugin store is a local catalog, not a remote marketplace.
+# Architecture v2.0.0
+src: CLI, prompt engine, media inspector, renderer and plugin manager. Extensions/Plugins/Core: core plugins. Extensions/Plugins/Modules: isolated executable official modules. Store and registry define capabilities and enablement. Prompts/Templates: short and long production contracts. Assets: user media. Output: prompts, reports and renders. Revisio_Fix is enabled by default. FFmpeg/FFprobe are required for media operations.

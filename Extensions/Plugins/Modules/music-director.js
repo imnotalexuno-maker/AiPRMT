@@ -1,0 +1,1 @@
+"use strict";const checks=["intro motif","build","reveal lift","ending resolve","licensed music and ducking"];module.exports={run(input={}){return{plugin:"Music Director",topic:input.topic||null,checks,requestedFps:input.fps||undefined};}};

@@ -1,0 +1,1 @@
+"use strict";const checks=["mesh","topology","normals","UVs","materials","textures","rig/weights","animation clips","external dependencies"];module.exports={run(input={}){return{plugin:"3D Model Audit",topic:input.topic||null,checks,requestedFps:input.fps||undefined};}};

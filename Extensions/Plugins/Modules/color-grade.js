@@ -1,0 +1,1 @@
+"use strict";const checks=["white balance","exposure","highlight protection","contrast","shot matching","palette consistency"];module.exports={run(input={}){return{plugin:"Color Grade",topic:input.topic||null,checks,requestedFps:input.fps||undefined};}};

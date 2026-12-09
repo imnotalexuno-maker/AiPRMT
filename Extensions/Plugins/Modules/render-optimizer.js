@@ -1,0 +1,1 @@
+"use strict";const checks=["MP4","H.264","yuv420p","AAC 256k","CRF 17","faststart","source FPS default"];module.exports={run(input={}){return{plugin:"Render Optimizer",topic:input.topic||null,checks,requestedFps:input.fps||undefined};}};

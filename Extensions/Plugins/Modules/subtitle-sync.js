@@ -1,0 +1,1 @@
+"use strict";const checks=["phrase segmentation","readable speed","voice alignment","verify names/numbers","SRT/WebVTT"];module.exports={run(input={}){return{plugin:"Subtitle Sync",topic:input.topic||null,checks,requestedFps:input.fps||undefined};}};

@@ -1,0 +1,1 @@
+"use strict";const checks=["dialogue priority","synchronized SFX","environment ambience","music ducking","avoid clipping"];module.exports={run(input={}){return{plugin:"Audio Layer",topic:input.topic||null,checks,requestedFps:input.fps||undefined};}};

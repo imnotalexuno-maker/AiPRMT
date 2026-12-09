@@ -1,0 +1,1 @@
+"use strict";const checks=["timecode","voiceover","visual action","camera","lighting","sound","transition"];module.exports={run(input={}){return{plugin:"Scene Director",topic:input.topic||null,checks,requestedFps:input.fps||undefined};}};

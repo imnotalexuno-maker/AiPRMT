@@ -1,0 +1,2 @@
+# Asset integrity
+Check existence, non-zero size, file signature/probe, decode success, relative paths, textures, fonts, audio, models, rigs, UVs, materials, animation clips and scene references. Distinguish required from optional. Stop delivery for missing/corrupt required assets. Report findings; never silently substitute unrelated assets.

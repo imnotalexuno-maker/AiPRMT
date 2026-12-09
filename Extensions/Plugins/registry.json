@@ -1,1 +1,89 @@
-{"schemaVersion":1,"plugins":[{"id":"revisio-fix","enabled":true},{"id":"prompt-optimizer","enabled":false},{"id":"theme-analyzer","enabled":false},{"id":"video-engine","enabled":false},{"id":"image-engine","enabled":false},{"id":"animation-engine","enabled":false},{"id":"audio-engine","enabled":false},{"id":"quality-control","enabled":false}]}
+{
+  "schemaVersion": 2,
+  "plugins": [
+    {
+      "id": "revisio-fix",
+      "enabled": true
+    },
+    {
+      "id": "story-architect",
+      "enabled": false
+    },
+    {
+      "id": "hook-lab",
+      "enabled": false
+    },
+    {
+      "id": "narration-studio",
+      "enabled": false
+    },
+    {
+      "id": "scene-director",
+      "enabled": false
+    },
+    {
+      "id": "camera-motion",
+      "enabled": false
+    },
+    {
+      "id": "model-audit-3d",
+      "enabled": false
+    },
+    {
+      "id": "continuity-guard",
+      "enabled": false
+    },
+    {
+      "id": "loop-detector",
+      "enabled": false
+    },
+    {
+      "id": "silence-guard",
+      "enabled": false
+    },
+    {
+      "id": "audio-layer",
+      "enabled": false
+    },
+    {
+      "id": "sfx-designer",
+      "enabled": false
+    },
+    {
+      "id": "music-director",
+      "enabled": false
+    },
+    {
+      "id": "subtitle-sync",
+      "enabled": false
+    },
+    {
+      "id": "pacing-editor",
+      "enabled": false
+    },
+    {
+      "id": "transition-lab",
+      "enabled": false
+    },
+    {
+      "id": "color-grade",
+      "enabled": false
+    },
+    {
+      "id": "fps-validator",
+      "enabled": false
+    },
+    {
+      "id": "render-optimizer",
+      "enabled": false
+    },
+    {
+      "id": "asset-integrity",
+      "enabled": false
+    },
+    {
+      "id": "export-validator",
+      "enabled": false
+    }
+  ]
+}

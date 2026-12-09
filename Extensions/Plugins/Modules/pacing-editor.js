@@ -1,0 +1,1 @@
+"use strict";const checks=["shorts 40–80 seconds","long 1–7 minutes","visual change every 2–5 sec","no filler loops"];module.exports={run(input={}){return{plugin:"Pacing Editor",topic:input.topic||null,checks,requestedFps:input.fps||undefined};}};

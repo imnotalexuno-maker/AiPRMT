@@ -1,0 +1,1 @@
+"use strict";const checks=["Hook","Context","Escalation","Key reveal","Consequences","Payoff; every beat adds information."];module.exports={run(input={}){return{plugin:"Story Architect",topic:input.topic||null,checks,requestedFps:input.fps||undefined};}};

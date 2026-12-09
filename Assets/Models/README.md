@@ -1,0 +1,1 @@
+Place 3D model files here. Validate mesh, UVs, materials, textures, rig and animation data.

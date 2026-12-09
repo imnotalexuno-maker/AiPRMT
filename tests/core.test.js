@@ -1,6 +1,5 @@
-"use strict";
-const test=require("node:test"),assert=require("node:assert/strict");
-const {generatePrompt}=require("../src/prompt-engine");
-const plugins=require("../src/plugin-manager");
-test("prompt template inserts topic and platform",()=>{const p=generatePrompt({topic:"What if?",platform:"shorts",style:"3D",duration:"30 seconds",language:"Spanish"});assert.match(p,/What if\?/);assert.match(p,/shorts/);assert.match(p,/30 seconds/);});
-test("Revisio_Fix is enabled by default",()=>assert.equal(plugins.isEnabled("revisio-fix"),true));
+"use strict";const test=require("node:test"),assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path"),{generatePrompt}=require("../src/prompt-engine"),plugins=require("../src/plugin-manager");
+test("short template has 40-80 second brief",()=>{const p=generatePrompt({topic:"demo",mode:"shorts"});assert.match(p,/40–80 seconds/);assert.match(p,/complete, informative narration/);});
+test("long template selected",()=>{const p=generatePrompt({topic:"demo",mode:"long"});assert.match(p,/1–7 minute video/);});
+test("20 unique plugins and Revisio_Fix enabled",()=>{const c=JSON.parse(fs.readFileSync(path.join(__dirname,"../Extensions/Plugins/store/catalog.json")));assert.equal(c.plugins.length,20);assert.equal(new Set(c.plugins.map(x=>x.id)).size,20);assert.equal(plugins.isEnabled("revisio-fix"),true);});
+test("modules export run",()=>{const c=JSON.parse(fs.readFileSync(path.join(__dirname,"../Extensions/Plugins/store/catalog.json")));for(const p of c.plugins)if(p.id!=="revisio-fix")assert.equal(typeof require("../Extensions/Plugins/Modules/"+p.id+".js").run,"function");});

@@ -1,0 +1,2 @@
+# Frame rates
+Supported target rates: 60, 90, 120, 144, 165, 210, 244 FPS and source preservation. Keep native source FPS unless delivery requires conversion. Unusual rates may not be supported by all editors, codecs or platforms. Current FFmpeg fps filter samples or duplicates frames; it does not synthesize motion. True interpolation requires a separate validated optical-flow tool.

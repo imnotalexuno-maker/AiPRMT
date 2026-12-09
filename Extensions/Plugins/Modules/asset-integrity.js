@@ -1,0 +1,1 @@
+"use strict";const checks=["missing files","zero-byte files","unreadable media","broken paths","missing fonts/textures","unlinked audio","temporary files"];module.exports={run(input={}){return{plugin:"Asset Integrity",topic:input.topic||null,checks,requestedFps:input.fps||undefined};}};

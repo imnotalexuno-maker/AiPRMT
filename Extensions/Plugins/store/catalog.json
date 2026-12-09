@@ -1,1 +1,111 @@
-{"name":"AiPRMT Official Plugin Store","version":1,"plugins":[{"id":"revisio-fix","name":"Revisio_Fix","description":"Second-pass video/audio review, ambient audio bed, reports, and folder watcher."},{"id":"prompt-optimizer","name":"Prompt Optimizer","description":"Improves prompt clarity and specificity."},{"id":"theme-analyzer","name":"Theme Analyzer","description":"Extracts tone, audience, and visual direction."},{"id":"video-engine","name":"Video Engine","description":"Video scene planning and production workflow."},{"id":"image-engine","name":"Image Engine","description":"Image prompt and visual reference workflows."},{"id":"animation-engine","name":"Animation Engine","description":"Motion, timing, and transition planning."},{"id":"audio-engine","name":"Audio Engine","description":"Narration and sound design planning."},{"id":"quality-control","name":"Quality Control","description":"Checks prompt completeness and production requirements."}]}
+{
+  "name": "AiPRMT Official Plugin Store",
+  "version": 2,
+  "plugins": [
+    {
+      "id": "revisio-fix",
+      "name": "Revisio_Fix",
+      "description": "Second-pass video/audio audit and safe correction."
+    },
+    {
+      "id": "story-architect",
+      "name": "Story Architect",
+      "description": "Narrative arc, beats, escalation and payoff."
+    },
+    {
+      "id": "hook-lab",
+      "name": "Hook Lab",
+      "description": "High-retention hooks and alternate intros."
+    },
+    {
+      "id": "narration-studio",
+      "name": "Narration Studio",
+      "description": "Detailed natural voiceover with pacing and factual checks."
+    },
+    {
+      "id": "scene-director",
+      "name": "Scene Director",
+      "description": "Timecoded shot plans with visual and sound direction."
+    },
+    {
+      "id": "camera-motion",
+      "name": "Camera Motion",
+      "description": "Motivated camera moves, framing and lens language."
+    },
+    {
+      "id": "model-audit-3d",
+      "name": "3D Model Audit",
+      "description": "Mesh, UV, material, texture, rig and animation integrity."
+    },
+    {
+      "id": "continuity-guard",
+      "name": "Continuity Guard",
+      "description": "Character, prop, lighting and geography continuity."
+    },
+    {
+      "id": "loop-detector",
+      "name": "Loop Detector",
+      "description": "Flags repeated motion and suspicious loop instructions."
+    },
+    {
+      "id": "silence-guard",
+      "name": "Silence Guard",
+      "description": "Prevents unexplained silent intervals and dead air."
+    },
+    {
+      "id": "audio-layer",
+      "name": "Audio Layer",
+      "description": "Dialogue, ambience, music and effects hierarchy."
+    },
+    {
+      "id": "sfx-designer",
+      "name": "SFX Designer",
+      "description": "Time-synced effects matched to visible action."
+    },
+    {
+      "id": "music-director",
+      "name": "Music Director",
+      "description": "Music arc, licensed tracks and dialogue ducking."
+    },
+    {
+      "id": "subtitle-sync",
+      "name": "Subtitle Sync",
+      "description": "Subtitle segmentation and voice synchronization."
+    },
+    {
+      "id": "pacing-editor",
+      "name": "Pacing Editor",
+      "description": "Shot rhythm, pauses and information density."
+    },
+    {
+      "id": "transition-lab",
+      "name": "Transition Lab",
+      "description": "Motivated transitions and clean visual flow."
+    },
+    {
+      "id": "color-grade",
+      "name": "Color Grade",
+      "description": "Exposure, palette, contrast and shot matching."
+    },
+    {
+      "id": "fps-validator",
+      "name": "FPS Validator",
+      "description": "Validates requested FPS and interpolation limits."
+    },
+    {
+      "id": "render-optimizer",
+      "name": "Render Optimizer",
+      "description": "Codec, quality, resolution and export settings."
+    },
+    {
+      "id": "asset-integrity",
+      "name": "Asset Integrity",
+      "description": "Missing, corrupt, empty and unlinked asset checks."
+    },
+    {
+      "id": "export-validator",
+      "name": "Export Validator",
+      "description": "Final stream, duration, FPS and decode checks."
+    }
+  ]
+}

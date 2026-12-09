@@ -1,0 +1,1 @@
+"use strict";const checks=["repeated shot descriptions","repeating motion cycle","unchanged pose/camera","flag for review; never silently delete"];module.exports={run(input={}){return{plugin:"Loop Detector",topic:input.topic||null,checks,requestedFps:input.fps||undefined};}};

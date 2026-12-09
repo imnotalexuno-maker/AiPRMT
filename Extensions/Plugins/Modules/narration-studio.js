@@ -1,0 +1,1 @@
+"use strict";const checks=["Complete spoken sentences","Facts and explanations","Varied sentence length","No dead air","No invented facts."];module.exports={run(input={}){return{plugin:"Narration Studio",topic:input.topic||null,checks,requestedFps:input.fps||undefined};}};

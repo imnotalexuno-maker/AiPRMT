@@ -1,0 +1,1 @@
+"use strict";const checks=["character","wardrobe/props","screen direction","lighting","object state","scale/perspective"];module.exports={run(input={}){return{plugin:"Continuity Guard",topic:input.topic||null,checks,requestedFps:input.fps||undefined};}};

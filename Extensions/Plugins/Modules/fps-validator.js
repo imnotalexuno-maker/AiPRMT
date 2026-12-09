@@ -1,0 +1,1 @@
+"use strict";const checks=["60","90","120","144","165","210","244","preserve source FPS; duplication is not interpolation"];module.exports={run(input={}){return{plugin:"FPS Validator",topic:input.topic||null,checks,requestedFps:input.fps||undefined};}};

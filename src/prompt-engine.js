@@ -1,4 +1,1 @@
-"use strict";
-const fs=require("node:fs"),path=require("node:path");
-function generatePrompt(o){const p=path.join(__dirname,"..","Prompts/Templates/short-video.md");return fs.readFileSync(p,"utf8").replace(/\{\{([A-Z_]+)\}\}/g,(_,k)=>({TOPIC:o.topic,PLATFORM:o.platform,STYLE:o.style,DURATION:o.duration,LANGUAGE:o.language}[k]||""));}
-module.exports={generatePrompt};
+"use strict";const fs=require("node:fs"),path=require("node:path");function generatePrompt(o){const mode=o.mode==="long"?"long":"shorts",file=path.join(__dirname,"..","Prompts/Templates",mode+"-video.md"),d={TOPIC:o.topic,PLATFORM:o.platform,STYLE:o.style,DURATION:o.duration,LANGUAGE:o.language,DETAIL:o.detail||"high"};return fs.readFileSync(file,"utf8").replace(/\{\{([A-Z_]+)\}\}/g,(_,k)=>d[k]||"");}module.exports={generatePrompt};

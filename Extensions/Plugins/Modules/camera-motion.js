@@ -1,0 +1,1 @@
+"use strict";const checks=["dolly-in","orbit","parallax","tracking","crane rise","one motivated move per shot"];module.exports={run(input={}){return{plugin:"Camera Motion",topic:input.topic||null,checks,requestedFps:input.fps||undefined};}};

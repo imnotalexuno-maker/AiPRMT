@@ -1,0 +1,2 @@
+# Video pipeline
+Generate prompt; produce full narration and timecoded scenes; validate models/textures/fonts/audio; generate shots and assemble in the chosen editor; run Revisio_Fix; inspect silence/freeze overlaps, black frames and peaks; mix supplied narration/music into a separate file; render target FPS; probe and decode final export; review subtitles, sync, continuity and ending. AiPRMT does not generate 3D geometry or synthesize AI speech without external providers.

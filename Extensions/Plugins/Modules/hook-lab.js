@@ -1,0 +1,1 @@
+"use strict";const checks=["3 curiosity hooks","Show key visual in first 1.5 seconds","No greeting or intro."];module.exports={run(input={}){return{plugin:"Hook Lab",topic:input.topic||null,checks,requestedFps:input.fps||undefined};}};

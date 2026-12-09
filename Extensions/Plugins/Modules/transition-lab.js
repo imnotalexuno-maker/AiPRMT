@@ -1,0 +1,1 @@
+"use strict";const checks=["match cut","motion match","foreground wipe","sound bridge","motivated hard cut"];module.exports={run(input={}){return{plugin:"Transition Lab",topic:input.topic||null,checks,requestedFps:input.fps||undefined};}};

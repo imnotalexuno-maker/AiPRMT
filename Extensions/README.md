@@ -1,0 +1,1 @@
+Core contains bundled core plugins. Modules contains isolated official plugins. Store contains catalog. Registry controls enablement.

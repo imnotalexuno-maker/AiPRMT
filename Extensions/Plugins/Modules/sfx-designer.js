@@ -1,0 +1,1 @@
+"use strict";const checks=["impact on contact","whoosh on motivated cut","location ambience","riser before reveal","synchronize cues"];module.exports={run(input={}){return{plugin:"SFX Designer",topic:input.topic||null,checks,requestedFps:input.fps||undefined};}};

@@ -1,8 +1,2 @@
-# AI output rules
-
-- Save finished renders to `Output/Videos/`.
-- Save generated prompts to `Output/Prompts/`.
-- Never overwrite source assets.
-- Keep generated content consistent with the prompt and its factual constraints.
-- Run `npm test` after code changes.
-- Keep `npm run watch:videos` running if automatic Revisio_Fix processing is required.
+# AI production contract v2.0.0
+Shorts: 40–80 seconds. Long form: explicit prompt, 1–7 minutes. Write detailed complete narration, not labels. Every timeline interval has voice or intentional ambience/music/SFX. No accidental dead air, repeated loops, frozen filler or visuals continuing after voiceover. Dialogue first; duck music and sync effects. Preserve character/prop/environment/light continuity. Verify every model, texture, font, audio and edit dependency; report missing/corrupt assets, never claim repairs not performed. Supported output FPS: 60/90/120/144/165/210/244; preserve source rate by default. FPS duplication is not true interpolation. Never overwrite source media. Probe and decode final exports. Do not invent facts or missing 3D components.

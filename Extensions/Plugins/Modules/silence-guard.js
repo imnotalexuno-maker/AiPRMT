@@ -1,0 +1,1 @@
+"use strict";const checks=["narration or intentional sound in every beat","no accidental silence","intentional pauses need sound/visual purpose"];module.exports={run(input={}){return{plugin:"Silence Guard",topic:input.topic||null,checks,requestedFps:input.fps||undefined};}};

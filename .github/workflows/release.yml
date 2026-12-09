@@ -10,7 +10,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Publish GitHub Release
+        with:
+          fetch-depth: 0
+      - name: Build source ZIP
+        run: git archive --format=zip --prefix="AiPRMT-${GITHUB_REF_NAME}/" "${GITHUB_REF_NAME}" -o "AiPRMT-${GITHUB_REF_NAME}.zip"
+      - name: Publish GitHub Release with ZIP
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "${GITHUB_REF_NAME}" --generate-notes --title "AiPRMT ${GITHUB_REF_NAME}"
+        run: gh release create "${GITHUB_REF_NAME}" "AiPRMT-${GITHUB_REF_NAME}.zip" --generate-notes --title "AiPRMT ${GITHUB_REF_NAME}"

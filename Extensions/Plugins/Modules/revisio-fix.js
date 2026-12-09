@@ -1,0 +1,1 @@
+"use strict";const core=require("../Core/revisio-fix");module.exports={run(input={}){if(input.file)return core.review(input.file,{fix:!!input.fix,music:input.music,narration:input.narration});return{plugin:"Revisio_Fix",actions:["analyze","review","watch"],usage:"Pass input.file to review a video; use fix:true for a separate corrected copy."};}};

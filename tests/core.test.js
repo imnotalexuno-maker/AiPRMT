@@ -2,4 +2,4 @@
 test("short template has 40-80 second brief",()=>{const p=generatePrompt({topic:"demo",mode:"shorts"});assert.match(p,/40–80 seconds/);assert.match(p,/complete, informative narration/);});
 test("long template selected",()=>{const p=generatePrompt({topic:"demo",mode:"long"});assert.match(p,/1–7 minute video/);});
 test("20 unique plugins and Revisio_Fix enabled",()=>{const c=JSON.parse(fs.readFileSync(path.join(__dirname,"../Extensions/Plugins/store/catalog.json")));assert.equal(c.plugins.length,20);assert.equal(new Set(c.plugins.map(x=>x.id)).size,20);assert.equal(plugins.isEnabled("revisio-fix"),true);});
-test("modules export run",()=>{const c=JSON.parse(fs.readFileSync(path.join(__dirname,"../Extensions/Plugins/store/catalog.json")));for(const p of c.plugins)if(p.id!=="revisio-fix")assert.equal(typeof require("../Extensions/Plugins/Modules/"+p.id+".js").run,"function");});
+test("every store plugin has an executable run entry",()=>{const c=JSON.parse(fs.readFileSync(path.join(__dirname,"../Extensions/Plugins/store/catalog.json")));for(const p of c.plugins)assert.equal(typeof require("../Extensions/Plugins/Modules/"+p.id+".js").run,"function",p.id);});
